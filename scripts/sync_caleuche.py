@@ -47,14 +47,29 @@ def pinned_fonts() -> tuple[dict, dict[str, Path]]:
 
 def refresh(caleuche: Path) -> None:
     manifest, fonts = pinned_fonts()
-    exporter = caleuche / "scripts/sync_caleuche_kerberos.py"
     generator = caleuche / "scripts/caleuche_variable.py"
     metrics = ROOT / "target/caleuche/metrics.json"
     variable_dir = ROOT / "target/caleuche/variable"
-    subprocess.run([
-        sys.executable, str(exporter), "--roman", str(fonts["roman"]),
-        "--italic", str(fonts["italic"]), "--output", str(metrics),
-    ], cwd=caleuche, check=True)
+    # The exporter defaults to a three-stop YTLC axis. Releases can have
+    # their default at the minimum, which needs only two measured heights.
+    sys.path.insert(0, str(caleuche / "scripts"))
+    try:
+        import sync_caleuche_kerberos as exporter
+    finally:
+        sys.path.pop(0)
+    height_ranges = set()
+    for path in fonts.values():
+        with TTFont(path) as font:
+            axis = next(axis for axis in font["fvar"].axes if axis.axisTag == "YTLC")
+            height_ranges.add((axis.minValue, axis.defaultValue, axis.maxValue))
+    if len(height_ranges) != 1:
+        raise ValueError("Roman and Italic lowercase-height ranges differ")
+    height_axis = height_ranges.pop()
+    exporter.HEIGHTS = tuple(sorted(set(height_axis)))
+    snapshot = exporter.snapshot(json.loads(exporter.DEFAULT_SNAPSHOT.read_text()),
+                                 exporter.FontPair(**fonts))
+    snapshot["axes"]["YTLC"] = list(height_axis)
+    exporter.write_snapshot(metrics, snapshot)
     styles = ("Regular", "Medium", "Bold")
     source_dir = caleuche / "fonts/iosevkacaleuche"
     subprocess.run([
