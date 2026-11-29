@@ -2,11 +2,11 @@
   "upstream": "https://github.com/jul-sh/iosevka-charon",
   "source_commit": "b6c681ce1005c9dd3e2b6c77065d55052ddd20b7",
   "source_url": "https://github.com/jul-sh/iosevka-charon/commit/b6c681ce1005c9dd3e2b6c77065d55052ddd20b7",
-  "checked_on": "2026-11-22",
-  "paired_kerberos_version": "v1.4.12",
+  "checked_on": "2026-11-29",
+  "paired_kerberos_version": "v1.5.0",
   "derivation": "Existing Caleuche static drawings with lowercase heights derived automatically from the site's pinned Kerberos fonts. Webfonts retain the previous exact Unicode coverage and OpenType features, with matching opsz and YTLC axes.",
   "build_plan_sha256": "6c7a13d8d4d79be91e3142a261ef658eb9719a839a72be2432906f92334e2d37",
-  "kerberos_metrics_sha256": "ad31bd3c9ea121dc185cbeb013226a7e29066cda1d2eae7d95df33409f5acc06",
+  "kerberos_metrics_sha256": "a3d1228a4666bb87970a684e90b90f87b52e27c1a06aaa84427b0762ac3568a8",
   "generator": {
     "path": "scripts/caleuche_variable.py",
     "sha256": "1c467cef844883f20500544278c145a80aa317a1d9b395c67f77d0d2a8a4f914"
@@ -92,23 +92,23 @@
     }
   ],
   "paired_kerberos_sources": {
-    "roman": "ae3e33eec3e5b5114f71f8c64a29b1ce23a877061a3fdc88eb11b6d2549f3f83",
-    "italic": "c4c7ad9b3be4bf69c7e2a080c62f477184c91f2fe2c9599f5b82fc2661db010c"
+    "roman": "fe57615a72e380ca1e9b6d858cd93405b38e6a272b1be55be3b2bdd07bbba921",
+    "italic": "75557d81ddf3642ec92da57b31fe4b05847f4c1419cba9b739a942e430e7e771"
   },
   "kerberos_font_sources": {
     "roman": {
-      "file": "Kerberos-v1.4.12-1c42931.woff2",
+      "file": "Kerberos-v1.5.0-c3eed20.woff2",
       "style": "roman",
-      "version": "1.412",
-      "sha256": "ae3e33eec3e5b5114f71f8c64a29b1ce23a877061a3fdc88eb11b6d2549f3f83",
-      "bytes": 2007604
+      "version": "1.500",
+      "sha256": "fe57615a72e380ca1e9b6d858cd93405b38e6a272b1be55be3b2bdd07bbba921",
+      "bytes": 2204856
     },
     "italic": {
-      "file": "Kerberos-Italic-v1.4.12-1c42931.woff2",
+      "file": "Kerberos-Italic-v1.5.0-c3eed20.woff2",
       "style": "italic",
-      "version": "1.412",
-      "sha256": "c4c7ad9b3be4bf69c7e2a080c62f477184c91f2fe2c9599f5b82fc2661db010c",
-      "bytes": 2213228
+      "version": "1.500",
+      "sha256": "75557d81ddf3642ec92da57b31fe4b05847f4c1419cba9b739a942e430e7e771",
+      "bytes": 2384100
     }
   }
 }
