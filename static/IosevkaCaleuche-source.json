@@ -6,7 +6,7 @@
   "paired_kerberos_version": "v1.5.0",
   "derivation": "Existing Caleuche static drawings with lowercase heights derived automatically from the site's pinned Kerberos fonts. Webfonts retain the previous exact Unicode coverage and OpenType features, with matching opsz and YTLC axes.",
   "build_plan_sha256": "6c7a13d8d4d79be91e3142a261ef658eb9719a839a72be2432906f92334e2d37",
-  "kerberos_metrics_sha256": "a3d1228a4666bb87970a684e90b90f87b52e27c1a06aaa84427b0762ac3568a8",
+  "kerberos_metrics_sha256": "eed8a7cc72146823453f4ad74a7d20582b74409c066c07a942317471781bf4ed",
   "generator": {
     "path": "scripts/caleuche_variable.py",
     "sha256": "1c467cef844883f20500544278c145a80aa317a1d9b395c67f77d0d2a8a4f914"
@@ -92,23 +92,23 @@
     }
   ],
   "paired_kerberos_sources": {
-    "roman": "fe57615a72e380ca1e9b6d858cd93405b38e6a272b1be55be3b2bdd07bbba921",
-    "italic": "75557d81ddf3642ec92da57b31fe4b05847f4c1419cba9b739a942e430e7e771"
+    "roman": "bcfb5d4d5dd59f806bcca5e36f82eca9a2be63b21abdc00bfd4538fa649c8be9",
+    "italic": "b6505e6d9e644d99f3f0e4d5a59e4a0f3a1d6424a4d4fb0a40fd23ec006b8760"
   },
   "kerberos_font_sources": {
     "roman": {
-      "file": "Kerberos-v1.5.0-c3eed20.woff2",
+      "file": "Kerberos-v1.5.0-5e22a7b.woff2",
       "style": "roman",
       "version": "1.500",
-      "sha256": "fe57615a72e380ca1e9b6d858cd93405b38e6a272b1be55be3b2bdd07bbba921",
-      "bytes": 2204856
+      "sha256": "bcfb5d4d5dd59f806bcca5e36f82eca9a2be63b21abdc00bfd4538fa649c8be9",
+      "bytes": 2190560
     },
     "italic": {
-      "file": "Kerberos-Italic-v1.5.0-c3eed20.woff2",
+      "file": "Kerberos-Italic-v1.5.0-5e22a7b.woff2",
       "style": "italic",
       "version": "1.500",
-      "sha256": "75557d81ddf3642ec92da57b31fe4b05847f4c1419cba9b739a942e430e7e771",
-      "bytes": 2384100
+      "sha256": "b6505e6d9e644d99f3f0e4d5a59e4a0f3a1d6424a4d4fb0a40fd23ec006b8760",
+      "bytes": 2374116
     }
   }
 }

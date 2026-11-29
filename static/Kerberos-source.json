@@ -6,24 +6,24 @@
     {
       "style": "roman",
       "source": "bundled",
-      "path": "fonts/Kerberos-v1.5.0-c3eed20.woff2",
-      "sha256": "fe57615a72e380ca1e9b6d858cd93405b38e6a272b1be55be3b2bdd07bbba921",
-      "bytes": 2204856,
+      "path": "fonts/Kerberos-v1.5.0-5e22a7b.woff2",
+      "sha256": "bcfb5d4d5dd59f806bcca5e36f82eca9a2be63b21abdc00bfd4538fa649c8be9",
+      "bytes": 2190560,
       "font_version": "Version 1.500",
       "source_url": "https://github.com/jul-sh/Kerberos/releases/download/v1.5.0/Kerberos-VF.woff2"
     },
     {
       "style": "italic",
       "source": "bundled",
-      "path": "fonts/Kerberos-Italic-v1.5.0-c3eed20.woff2",
-      "sha256": "75557d81ddf3642ec92da57b31fe4b05847f4c1419cba9b739a942e430e7e771",
-      "bytes": 2384100,
+      "path": "fonts/Kerberos-Italic-v1.5.0-5e22a7b.woff2",
+      "sha256": "b6505e6d9e644d99f3f0e4d5a59e4a0f3a1d6424a4d4fb0a40fd23ec006b8760",
+      "bytes": 2374116,
       "font_version": "Version 1.500",
       "source_url": "https://github.com/jul-sh/Kerberos/releases/download/v1.5.0/Kerberos-Italic-VF.woff2"
     }
   ],
   "release_url": "https://github.com/jul-sh/Kerberos/releases/tag/v1.5.0",
-  "released_at": "2026-11-29T16:17:13Z",
-  "source_commit": "c3eed20fb3e457f1018de759277d8a37b862bd48",
+  "released_at": "2026-11-29T19:52:45Z",
+  "source_commit": "5e22a7bf8fb79af52177c2ac8100656c7a0d5fcd",
   "checked_on": "2026-11-29"
 }
