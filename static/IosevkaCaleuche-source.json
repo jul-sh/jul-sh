@@ -2,11 +2,11 @@
   "upstream": "https://github.com/jul-sh/iosevka-charon",
   "source_commit": "b6c681ce1005c9dd3e2b6c77065d55052ddd20b7",
   "source_url": "https://github.com/jul-sh/iosevka-charon/commit/b6c681ce1005c9dd3e2b6c77065d55052ddd20b7",
-  "checked_on": "2026-12-19",
-  "paired_kerberos_version": "v1.6.2",
+  "checked_on": "2026-12-20",
+  "paired_kerberos_version": "v1.6.3",
   "derivation": "Existing Caleuche static drawings with lowercase heights derived automatically from the site's pinned Kerberos fonts. Webfonts retain the previous exact Unicode coverage and OpenType features, with matching opsz and YTLC axes.",
   "build_plan_sha256": "6c7a13d8d4d79be91e3142a261ef658eb9719a839a72be2432906f92334e2d37",
-  "kerberos_metrics_sha256": "3bb72dbc1b2322c381806ee2e850d59e5d598525ba40c4a7ce515441413e58df",
+  "kerberos_metrics_sha256": "2f80a260dd88cc1250826d1f47c5e75b500545f52a13b6c5aae7fdf30f6c9cf0",
   "generator": {
     "path": "scripts/caleuche_variable.py",
     "sha256": "1c467cef844883f20500544278c145a80aa317a1d9b395c67f77d0d2a8a4f914"
@@ -14,12 +14,12 @@
   "fonts": [
     {
       "file": "IosevkaCaleuche-Regular[YTLC,opsz].woff2",
-      "sha256": "287b91360bfb87fafaff183876cfe70b1c726e3f1a892d25549c06ce43d0b740",
-      "bytes": 32408,
+      "sha256": "86979d43e4690b97e72397fd0ab32367f0a44a8383b12f929f49ea5d3e12a59b",
+      "bytes": 32352,
       "font_version": "Version 34.802",
       "glyph_count": 645,
       "unicode_codepoint_count": 192,
-      "source_ttf_sha256": "3c15f762600901b3f34695aae3ca80679c461830f41a8f6c2444dc1c2cd26755",
+      "source_ttf_sha256": "714f08aadc9aad5e8bd25900a4c6274438d82e761e6d9e2017b7cd7728563ea4",
       "axes": [
         {
           "tag": "opsz",
@@ -40,12 +40,12 @@
     },
     {
       "file": "IosevkaCaleuche-Medium[YTLC,opsz].woff2",
-      "sha256": "c6d859edb6da8aabc2a1a5be5e49da9638e84a331f03c698e056308dd58328b4",
-      "bytes": 32400,
+      "sha256": "6233ba1a35517c1d77c1b64d5c41926ec1117416a4eb26b1e4a4e3f837818997",
+      "bytes": 32384,
       "font_version": "Version 34.802",
       "glyph_count": 645,
       "unicode_codepoint_count": 192,
-      "source_ttf_sha256": "0dfd1691aa95ade20b85d55546ca31fb90ee0c46199d3ee2bee3173a606604ea",
+      "source_ttf_sha256": "e9af2a73d66ef40bcd0da1048b9499ae34ac503a50119f8daeddc75727491d7f",
       "axes": [
         {
           "tag": "opsz",
@@ -66,12 +66,12 @@
     },
     {
       "file": "IosevkaCaleuche-Bold[YTLC,opsz].woff2",
-      "sha256": "a3394745967394a45b3d4bc4398758ba1c4d761913dd04454759458b02a2defa",
-      "bytes": 33724,
+      "sha256": "7647bc822a810d123db640fd5b3d0943492eb26de528345bd4f6a568a8bcb8fe",
+      "bytes": 33824,
       "font_version": "Version 34.802",
       "glyph_count": 645,
       "unicode_codepoint_count": 192,
-      "source_ttf_sha256": "60072de724dc6af7297d2c82020f24f5f4fcabfb51a0a8b325d2b8f6fc9d5e15",
+      "source_ttf_sha256": "4bb130b3a14a9344189fd0581e228a6f75f76d36aaa743fb3029f08bbcef9845",
       "axes": [
         {
           "tag": "opsz",
@@ -92,23 +92,23 @@
     }
   ],
   "paired_kerberos_sources": {
-    "roman": "a048ca12bfda7d31d9e000e878ba082ddbda24c3f7e066590356333fa83cd48b",
-    "italic": "2b228e00d1fa47197505b85dfe22520b01fdcf695f3eed955396e9ba4ad557e7"
+    "roman": "83a0972f2d78337bcc88ea1d1d355e8c96a47cb31816908aa1b99168bb917322",
+    "italic": "80f766a5312cafec70bb79725dfd4d5a33813453152b76712aa118a870db7093"
   },
   "kerberos_font_sources": {
     "roman": {
-      "file": "Kerberos-v1.6.2-ba4753f.woff2",
+      "file": "Kerberos-v1.6.3-619f60d.woff2",
       "style": "roman",
-      "version": "1.602",
-      "sha256": "a048ca12bfda7d31d9e000e878ba082ddbda24c3f7e066590356333fa83cd48b",
-      "bytes": 2103996
+      "version": "1.603",
+      "sha256": "83a0972f2d78337bcc88ea1d1d355e8c96a47cb31816908aa1b99168bb917322",
+      "bytes": 2103748
     },
     "italic": {
-      "file": "Kerberos-Italic-v1.6.2-ba4753f.woff2",
+      "file": "Kerberos-Italic-v1.6.3-619f60d.woff2",
       "style": "italic",
-      "version": "1.602",
-      "sha256": "2b228e00d1fa47197505b85dfe22520b01fdcf695f3eed955396e9ba4ad557e7",
-      "bytes": 2314852
+      "version": "1.603",
+      "sha256": "80f766a5312cafec70bb79725dfd4d5a33813453152b76712aa118a870db7093",
+      "bytes": 2312828
     }
   }
 }
