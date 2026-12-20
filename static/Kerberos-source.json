@@ -1,29 +1,29 @@
 {
   "upstream": "https://github.com/jul-sh/Kerberos",
-  "release": "v1.5.0",
-  "notes": "Pinned official v1.5.0 variable fonts. Boot cuts use grade -20 and normal lowercase height; progressive cuts retain all four axes.",
+  "release": "v1.6.2",
+  "notes": "Pinned official v1.6.2 variable fonts. Boot cuts use grade -20 and normal lowercase height; progressive cuts retain all four axes.",
   "sources": [
     {
       "style": "roman",
       "source": "bundled",
-      "path": "fonts/Kerberos-v1.5.0-5e22a7b.woff2",
-      "sha256": "bcfb5d4d5dd59f806bcca5e36f82eca9a2be63b21abdc00bfd4538fa649c8be9",
-      "bytes": 2190560,
-      "font_version": "Version 1.500",
-      "source_url": "https://github.com/jul-sh/Kerberos/releases/download/v1.5.0/Kerberos-VF.woff2"
+      "path": "fonts/Kerberos-v1.6.2-ba4753f.woff2",
+      "sha256": "a048ca12bfda7d31d9e000e878ba082ddbda24c3f7e066590356333fa83cd48b",
+      "bytes": 2103996,
+      "font_version": "Version 1.602",
+      "source_url": "https://github.com/jul-sh/Kerberos/releases/download/v1.6.2/Kerberos-VF.woff2"
     },
     {
       "style": "italic",
       "source": "bundled",
-      "path": "fonts/Kerberos-Italic-v1.5.0-5e22a7b.woff2",
-      "sha256": "b6505e6d9e644d99f3f0e4d5a59e4a0f3a1d6424a4d4fb0a40fd23ec006b8760",
-      "bytes": 2374116,
-      "font_version": "Version 1.500",
-      "source_url": "https://github.com/jul-sh/Kerberos/releases/download/v1.5.0/Kerberos-Italic-VF.woff2"
+      "path": "fonts/Kerberos-Italic-v1.6.2-ba4753f.woff2",
+      "sha256": "2b228e00d1fa47197505b85dfe22520b01fdcf695f3eed955396e9ba4ad557e7",
+      "bytes": 2314852,
+      "font_version": "Version 1.602",
+      "source_url": "https://github.com/jul-sh/Kerberos/releases/download/v1.6.2/Kerberos-Italic-VF.woff2"
     }
   ],
-  "release_url": "https://github.com/jul-sh/Kerberos/releases/tag/v1.5.0",
-  "released_at": "2026-11-29T19:52:45Z",
-  "source_commit": "5e22a7bf8fb79af52177c2ac8100656c7a0d5fcd",
-  "checked_on": "2026-11-29"
+  "release_url": "https://github.com/jul-sh/Kerberos/releases/tag/v1.6.2",
+  "released_at": "2026-12-20T01:01:58Z",
+  "source_commit": "ba4753fc66654e25b78bc40520cab0fb4ba9e91a",
+  "checked_on": "2026-12-19"
 }
