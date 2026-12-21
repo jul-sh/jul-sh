@@ -331,8 +331,8 @@ fn about_fragment(fragment: String, static_root: &str) -> Result<String> {
     )?;
     replace_readme_marker(
         &mut introduction,
-        r#"<a href="CV.html">my CV</a>"#,
-        r#"<a class="cv-link" href="CV.html">my CV</a>"#,
+        r#"<a href="CV.html">"#,
+        r#"<a class="cv-link" href="CV.html">"#,
     )?;
 
     Ok(format!(
@@ -477,11 +477,13 @@ fn transform_events<'a>(
     all_md: &HashSet<PathBuf>,
 ) -> Result<Vec<Event<'a>>> {
     let mut out = Vec::new();
+    let mut in_link = false;
 
     for ev in Parser::new(markdown) {
         match ev {
             // If a markdown link points to an existing .md in the project, rewrite to its .html path.
             Event::Start(Tag::Link(link_ty, mut dest, title)) => {
+                in_link = true;
                 if dest.ends_with(".md") {
                     // Resolve relative to current file directory.
                     let dest_string = dest.to_string();
@@ -498,8 +500,50 @@ fn transform_events<'a>(
                 }
                 out.push(Event::Start(Tag::Link(link_ty, dest, title)));
             }
+            Event::End(Tag::Link(..)) => {
+                in_link = false;
+                out.push(ev);
+            }
+            // Transform individual words so links can still wrap between them.
+            Event::Text(text) if in_link => {
+                for (i, word) in text.split(' ').enumerate() {
+                    if i > 0 {
+                        out.push(Event::Text(" ".into()));
+                    }
+                    if !word.is_empty() {
+                        out.push(Event::Html(r#"<span class="link-word">"#.into()));
+                        out.push(Event::Text(word.to_owned().into()));
+                        out.push(Event::Html("</span>".into()));
+                    }
+                }
+            }
             other => out.push(other),
         }
     }
     Ok(out)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn link_words_preserve_spaces_and_escape_text_inside_the_anchor() {
+        let events = transform_events(
+            Path::new("CV.md"),
+            "See [Safety & Security](report.html).",
+            &HashSet::new(),
+        )
+        .unwrap();
+        let mut html = String::new();
+        html::push_html(&mut html, events.into_iter());
+        assert_eq!(
+            html.trim(),
+            concat!(
+                r#"<p>See <a href="report.html"><span class="link-word">Safety</span> "#,
+                r#"<span class="link-word">&amp;</span> "#,
+                r#"<span class="link-word">Security</span></a>.</p>"#,
+            )
+        );
+    }
 }
