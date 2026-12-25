@@ -42,7 +42,7 @@ Joined the web platform rebuild as one of four engineers and helped grow the tea
 ## Talks
 
 * *DICE Attestation on AMD SEV-SNP.* With Ivan Petrov. [OC3 2024](https://www.youtube.com/watch?v=LaT_vgz3Dd4).
-* *Beyond the Paper: Operationalizing Auto Red Teaming for Measurable Model Evaluation & Development.* AI Red Team Colloquium (invite-only, hosted by Microsoft), 2026.
+* *Beyond the Paper: Operationalizing Auto Red Teaming for Measurable Model Evaluation & Development.* AI Red Team Colloquium (hosted by Microsoft), 2026.
 
 ## Education
 
